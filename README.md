@@ -1,0 +1,26 @@
+# Hi, I'm Md. Farhan Sadik 👋
+
+Computer Science and Engineering student at **BUET** (CSE '22). I build full-stack web applications and practise data structures and algorithms in C++.
+
+## Featured projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [CareBit](https://github.com/farhan5384/carebit) | Hospital management system for patients, doctors and admins: appointments, tests, pharmacy and billing | React, Node.js, Express, Oracle |
+| [EcoChar](https://github.com/farhan5384/hyacinth-to-energy) | Team prototype for turning water hyacinth into hydrochar fuel | React, Vite |
+| [Research Portfolio](https://github.com/farhan5384/portfolio-website) | Database-driven portfolio website built for a researcher | React, Vite, Supabase |
+
+## Achievement
+
+🏆 **Second Prize (Global)**, ISETS-ESCAP Youth Voice on Energy Transition 2025, with Team Veni Vidi Vici
+
+## Tech I work with
+
+**Languages:** C++, JavaScript, SQL\
+**Web:** React, Node.js, Express\
+**Databases:** Oracle, Supabase\
+**Tools:** Git, GitHub, Vite
+
+## Problem solving
+
+My solutions are synced to [neetcode-submissions](https://github.com/farhan5384/neetcode-submissions).
