@@ -10,9 +10,12 @@ Computer Science and Engineering student at **BUET** (CSE '22). I build full-sta
 | [EcoChar](https://github.com/farhan5384/hyacinth-to-energy) | Team prototype for turning water hyacinth into hydrochar fuel | React, Vite |
 | [Research Portfolio](https://github.com/farhan5384/portfolio-website) | Database-driven portfolio website built for a researcher | React, Vite, Supabase |
 
-## Achievement
+## Achievements
 
 🏆 **Second Prize (Global)**, ISETS-ESCAP Youth Voice on Energy Transition 2025, with Team Veni Vidi Vici
+
+🏆 **Champion**, Humanitarian Project Idea Contest, SympSIST 2023 (ICCIT 2023, IEEE Bangladesh Section), with Team BUET Brothers ([announcement](https://www.facebook.com/share/p/1KiikWQt3b/))\
+**Murdhwani** is a real-time Bangla Sign Language interpreter that uses CNN-based models to recognise signs and sign alphabets.
 
 ## Tech I work with
 
