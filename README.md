@@ -23,4 +23,6 @@ Computer Science and Engineering student at **BUET** (CSE '22). I build full-sta
 
 ## Problem solving
 
-My solutions are synced to [neetcode-submissions](https://github.com/farhan5384/neetcode-submissions).
+- [LeetCode: Farhan_Sadik](https://leetcode.com/u/Farhan_Sadik/)
+- [Codeforces: farhan0987](https://codeforces.com/profile/farhan0987)
+- [NeetCode solutions](https://github.com/farhan5384/neetcode-submissions)
