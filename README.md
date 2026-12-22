@@ -1,6 +1,6 @@
 # Hi, I'm Md. Farhan Sadik 👋
 
-Computer Science and Engineering student at **BUET** (CSE '22). I build full-stack web applications and practise data structures and algorithms in C++.
+Computer Science and Engineering student at **BUET** (CSE '22). I build full-stack web applications and practise data structures and algorithms mainly in C++ and Java.
 
 ## Featured projects
 
@@ -16,9 +16,9 @@ Computer Science and Engineering student at **BUET** (CSE '22). I build full-sta
 
 ## Tech I work with
 
-**Languages:** C++, JavaScript, SQL\
-**Web:** React, Node.js, Express\
-**Databases:** Oracle, Supabase\
+**Languages:** C, C++, Java, Python, JavaScript, SQL\
+**Web:** HTML, CSS, React, Node.js, Express\
+**Databases:** Oracle, PostgreSQL, Supabase\
 **Tools:** Git, GitHub, Vite
 
 ## Problem solving
